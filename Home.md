@@ -30,5 +30,5 @@ Bock writes:
 * "Of course, this doesn’t apply everywhere. As O’Boyle and Aguinis point out, “Industries and organizations that rely on manual labor, have limited technology, and place strict standards for both minimum and maximum production” are places where you’ll see a normal distribution of performance. In those environments there’s little opportunity for exceptional achievement. But everywhere else, this distribution holds sway."
 
 Bock cites:
-
-Herman Aguinis and Ernest O’Boyle Jr., “[Star Performers in Twenty-First Century Organizations](https://www.worldcat.org/search?q=956624408&qt=owc_search),” Personnel Psychology 67, no. 2 (2014): 313–350. https://doi.org/10.1111/peps.12054
+1. Ernest O’Boyle Jr. and Herman Aguinis, “The Best and the Rest: Revisiting the Norm of Normality of Individual Performance,” Personnel Psychology 65, no. 1 (2012): 79–119. http://doi.org/10.1111/j.1744-6570.2011.01239.x
+2. Herman Aguinis and Ernest O’Boyle Jr., “Star Performers in Twenty-First Century Organizations” Personnel Psychology 67, no. 2 (2014): 313–350. https://doi.org/10.1111/peps.12054
